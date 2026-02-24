@@ -1,0 +1,32 @@
+# Cursor Rules — Shdzh Bot (FastAPI + Telegram/LINE)
+
+## Workflow
+
+### Planning (non-trivial tasks)
+1. **Explore** codebase first — understand existing patterns
+2. **Plan in a text file** — iterate until solid
+3. After approval: **implement it all** — do not skip steps
+
+### Implementation
+- Do not stop to ask questions mid-implementation — finish the work
+- Do not add unnecessary comments or docstrings
+- Keep code clean — no AI-generated boilerplate
+
+### Bugfixes
+- Skip heavy planning — just fix and verify
+
+## Tech Stack
+
+- Python 3.9 + FastAPI + uvicorn
+- LINE Bot SDK + Telegram Bot API
+- OpenAI API
+- SQLAlchemy + asyncpg/aiosqlite
+- Pydantic v2, Docker
+
+## Rules
+
+- Pydantic models — no raw dicts or `Any`
+- Business logic in services, not in routes
+- Environment variables via `.env` — never hardcode secrets
+- Async handlers where possible
+- Keep bot handlers thin — delegate to services
